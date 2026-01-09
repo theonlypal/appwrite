@@ -5439,16 +5439,16 @@
     "packages-dev": [
         {
             "name": "appwrite/sdk-generator",
-            "version": "1.8.9",
+            "version": "1.8.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/appwrite/sdk-generator.git",
-                "reference": "5fc210f7403f9ecfa068cd2a74210ec6e2a3cec1"
+                "reference": "28217b1d722ad2b217559c3a371eafd4d070614d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/appwrite/sdk-generator/zipball/5fc210f7403f9ecfa068cd2a74210ec6e2a3cec1",
-                "reference": "5fc210f7403f9ecfa068cd2a74210ec6e2a3cec1",
+                "url": "https://api.github.com/repos/appwrite/sdk-generator/zipball/28217b1d722ad2b217559c3a371eafd4d070614d",
+                "reference": "28217b1d722ad2b217559c3a371eafd4d070614d",
                 "shasum": ""
             },
             "require": {
@@ -5484,9 +5484,9 @@
             "description": "Appwrite PHP library for generating API SDKs for multiple programming languages and platforms",
             "support": {
                 "issues": "https://github.com/appwrite/sdk-generator/issues",
-                "source": "https://github.com/appwrite/sdk-generator/tree/1.8.9"
+                "source": "https://github.com/appwrite/sdk-generator/tree/1.8.10"
             },
-            "time": "2026-01-02T12:09:51+00:00"
+            "time": "2026-01-09T11:40:35+00:00"
         },
         {
             "name": "doctrine/annotations",
